@@ -46,14 +46,3 @@ A console-based quiz game built in **C** inspired by the classic "Who Wants to B
 
 ---
 
-## How to Run
-
-### Prerequisites
-- A C compiler such as **GCC** (MinGW on Windows, or built-in GCC on Linux/macOS).
-
-### Compilation & Execution
-
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git)
-   cd YOUR-REPO-NAME
